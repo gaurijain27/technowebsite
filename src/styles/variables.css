@@ -1,0 +1,19 @@
+:root {
+  --forest: #172D29;
+  --forest-light: #315B4C;
+  --sage: #A9C9B2;
+  --mint: #DCE9DD;
+
+  --canvas: #F5F3EB;
+  --paper: #FFFFFF;
+
+  --lilac: #B8ADEA;
+  --peach: #F1C8A8;
+
+  --ink: #25282A;
+  --muted: #777E78;
+  --border: rgba(23, 45, 41, 0.14);
+
+  --ease-smooth: cubic-bezier(.22, 1, .36, 1);
+  --ease-editorial: cubic-bezier(.2, .8, .2, 1);
+}

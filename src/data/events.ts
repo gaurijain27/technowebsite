@@ -1,0 +1,298 @@
+export interface ClubEvent {
+  id: string;
+  number: string;
+  title: string;
+  subtitle: string;
+  category: 'Hackathon' | 'Workshop' | 'Exhibition' | 'Challenge' | 'Symposium';
+  date: string;
+  time: string;
+  venue: string;
+  status: 'Open' | 'Filling Fast' | 'Waitlist' | 'Closed';
+  description: string;
+  fullOverview: string;
+  keyTakeaways: string[];
+  prerequisites: string[];
+  capacity: number;
+  registeredCount: number;
+  accentColor: string;
+  coverImage: string;
+}
+
+export const EVENTS_DATA: ClubEvent[] = [
+  {
+    id: 'code-chronicles',
+    number: '01',
+    title: 'THE CODE CHRONICLES',
+    subtitle: 'Competitive Algorithmic Arena & Speed Architecture',
+    category: 'Challenge',
+    date: 'Dec 12, 2026',
+    time: '14:00 – 19:00 IST',
+    venue: 'Turing Amphitheater & Online',
+    status: 'Open',
+    description: 'A 5-hour high-tempo engineering sprint exploring concurrent data structures, graph traversal optimizations, and rapid prototype refactoring.',
+    fullOverview: 'The Code Chronicles pits multidisciplinary problem solvers against algorithmic challenges designed by alumni in distributed systems and systems research. Participants cycle through progressive tiers—from memory-constrained challenges to live code reviews.',
+    keyTakeaways: [
+      'Mastery of spatial & time-complexity optimizations under pressure',
+      'Architectural teardowns with industry engineers',
+      'Direct peer feedback and automated test harness benchmarks'
+    ],
+    prerequisites: ['Proficiency in C++, Rust, Go, or Python', 'Fundamental algorithmic fluency'],
+    capacity: 120,
+    registeredCount: 84,
+    accentColor: '#315B4C',
+    coverImage: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    id: 'buildathon-2026',
+    number: '02',
+    title: 'BUILDATHON // ZERO TO ONE',
+    subtitle: '48-Hour Full-Stack & Hardware Odyssey',
+    category: 'Hackathon',
+    date: 'Dec 18–20, 2026',
+    time: '48 Hours Continuous',
+    venue: 'Technovation Maker Lab & Central Quad',
+    status: 'Filling Fast',
+    description: 'Transform theoretical concepts into tangible, deployable artifacts. Web, edge computing, autonomous bots, and digital generative tools built over two sleepless days.',
+    fullOverview: 'Our flagship semester hackathon brings together designers, engineers, and researchers to assemble complete end-to-end software and hardware products. Features midnight mentor rounds, sensor toolkits, and investor showcases.',
+    keyTakeaways: [
+      'Rapid validation and product deployment within 48 hours',
+      'Access to 3D printers, microcontrollers, and cloud GPU clusters',
+      'Showcase to seed investors and engineering leaders'
+    ],
+    prerequisites: ['Curiosity and an eagerness to ship products', 'Team of 2–4 members'],
+    capacity: 200,
+    registeredCount: 172,
+    accentColor: '#172D29',
+    coverImage: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    id: 'tech-escape',
+    number: '03',
+    title: 'TECH ESCAPE ROOM',
+    subtitle: 'Cryptographic Puzzles & Systems Debugging',
+    category: 'Challenge',
+    date: 'Jan 08, 2027',
+    time: '16:00 – 21:00 IST',
+    venue: 'Cyber Systems Laboratory (Hall 4)',
+    status: 'Open',
+    description: 'An interactive physical-meets-digital escape chamber where solving reverse engineering puzzles and network exploits unlocks physical doors.',
+    fullOverview: 'Participants work in squad formations to diagnose corrupted network packets, patch memory leaks, crack cipher wheels, and bypass physical lockouts in an immersive, ambient laboratory environment.',
+    keyTakeaways: [
+      'Practical hands-on vulnerability diagnosis',
+      'Teamwork under simulated incident response conditions',
+      'Low-level network and binary inspection techniques'
+    ],
+    prerequisites: ['Basic command line familiarity', 'General problem-solving curiosity'],
+    capacity: 60,
+    registeredCount: 39,
+    accentColor: '#B8ADEA',
+    coverImage: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    id: 'ai-explorers',
+    number: '04',
+    title: 'AI EXPLORERS // DIFFUSION & LLMS',
+    subtitle: 'Deep Learning Architectures from Scratch',
+    category: 'Workshop',
+    date: 'Jan 15, 2027',
+    time: '10:00 – 17:00 IST',
+    venue: 'Seminar Hall B & Virtual Stream',
+    status: 'Open',
+    description: 'Deconstruct transformer attention heads, latent diffusion mechanics, and fine-tuning pipelines through code rather than abstract slides.',
+    fullOverview: 'A masterclass designed to take you beneath the APIs. We implement self-attention in PyTorch, discuss quantization at the tensor level, and explore local inference optimization on edge devices.',
+    keyTakeaways: [
+      'Self-attention implementation from first principles',
+      'Hands-on parameter-efficient fine-tuning (LoRA / QLoRA)',
+      'Deploying lightweight models on consumer silicon'
+    ],
+    prerequisites: ['Python intermediate', 'Basic linear algebra and calculus'],
+    capacity: 100,
+    registeredCount: 65,
+    accentColor: '#A9C9B2',
+    coverImage: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    id: 'design-jam',
+    number: '05',
+    title: 'EXPERIMENTAL DESIGN JAM',
+    subtitle: 'Spatial UI, WebGL & Editorial Systems',
+    category: 'Workshop',
+    date: 'Jan 22, 2027',
+    time: '13:00 – 18:30 IST',
+    venue: 'Creative Computing Studio',
+    status: 'Open',
+    description: 'Break free from boilerplate templates. Dive into creative coding, GLSL shaders, kinetic typography, and organic digital physics for the modern web.',
+    fullOverview: 'Co-hosted by digital artists and frontend engineers, this intensive session covers coordinate transformation matrices, Three.js shaders, spring physics in UI, and fluid typography principles.',
+    keyTakeaways: [
+      'Building custom 3D web canvases and shader materials',
+      'Spring physics and scroll-driven choreography',
+      'Crafting editorial grade digital micro-interactions'
+    ],
+    prerequisites: ['Familiarity with HTML/CSS and modern JavaScript'],
+    capacity: 80,
+    registeredCount: 52,
+    accentColor: '#F1C8A8',
+    coverImage: 'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    id: 'robotics-lab',
+    number: '06',
+    title: 'AUTONOMOUS ROBOTICS SPRINT',
+    subtitle: 'ROS2, LiDAR Mapping & Edge Vision',
+    category: 'Workshop',
+    date: 'Feb 05, 2027',
+    time: '11:00 – 18:00 IST',
+    venue: 'Robotics & Mechatronics Bay',
+    status: 'Waitlist',
+    description: 'Construct real-time obstacle avoidance routines, sensor fusion pipelines, and SLAM mapping using open-source ROS2 and Jetson kits.',
+    fullOverview: 'Teams calibrate camera arrays, interpret LiDAR point clouds, and deploy path planning algorithms on mobile test rovers across an obstacle arena.',
+    keyTakeaways: [
+      'ROS2 nodes and publisher-subscriber architectures',
+      'Point cloud visualization and occupancy grid generation',
+      'Real-world sensor noise filtering and kinematic controls'
+    ],
+    prerequisites: ['C++ or Python basics', 'Passion for hardware systems'],
+    capacity: 45,
+    registeredCount: 45,
+    accentColor: '#172D29',
+    coverImage: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    id: 'cloud-summit',
+    number: '07',
+    title: 'RESILIENT SYSTEMS COLLOQUIUM',
+    subtitle: 'Distributed Systems & Chaos Engineering',
+    category: 'Symposium',
+    date: 'Feb 12, 2027',
+    time: '15:00 – 19:30 IST',
+    venue: 'Auditorium 1',
+    status: 'Open',
+    description: 'Learn how massive global platforms survive fiber cuts, split-brain partitions, and cascading database failovers.',
+    fullOverview: 'Featuring technical talks and live chaos experiments where engineers intentionally inject network latency, terminate Kubernetes pods, and observe raft consensus recoveries.',
+    keyTakeaways: [
+      'Consensus algorithms (Raft and Paxos) broken down visually',
+      'Chaos mesh experiments in live Kubernetes environments',
+      'Observability and tracing high-throughput microservices'
+    ],
+    prerequisites: ['General computing curiosity'],
+    capacity: 150,
+    registeredCount: 91,
+    accentColor: '#315B4C',
+    coverImage: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    id: 'quantum-intro',
+    number: '08',
+    title: 'QUANTUM HORIZONS',
+    subtitle: 'Qubits, Superposition & Quantum Algorithms',
+    category: 'Workshop',
+    date: 'Feb 19, 2027',
+    time: '14:00 – 17:30 IST',
+    venue: 'Theoretical Physics Wing (Lecture Hall 2)',
+    status: 'Open',
+    description: 'Simulate quantum circuits using Qiskit. Understand Bell states, quantum teleportation proofs, and Deutsch-Jozsa speedups.',
+    fullOverview: 'An approachable entry point into quantum computational logic without requiring graduate-level physics prerequisites.',
+    keyTakeaways: [
+      'Visualizing quantum states on the Bloch Sphere',
+      'Assembling multi-qubit Hadamard and CNOT gate circuits',
+      'Running simulation experiments on IBM Quantum hardware'
+    ],
+    prerequisites: ['Familiarity with matrix multiplication'],
+    capacity: 70,
+    registeredCount: 48,
+    accentColor: '#B8ADEA',
+    coverImage: 'https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    id: 'web3-governance',
+    number: '09',
+    title: 'DECENTRALIZED ARCHITECTURES',
+    subtitle: 'Smart Contract Security & Zero Knowledge',
+    category: 'Symposium',
+    date: 'Feb 26, 2027',
+    time: '16:00 – 20:00 IST',
+    venue: 'Innovation Hub Stage',
+    status: 'Open',
+    description: 'Investigating EVM execution internals, zero-knowledge snarks, and common re-entrancy pitfalls in financial primitives.',
+    fullOverview: 'Deep dive into formal verification tools, audit reports of major protocol exploits, and zk-proof verification circuits.',
+    keyTakeaways: [
+      'EVM bytecode inspection and gas optimization patterns',
+      'ZK-SNARK math fundamentals and Circom circuit building',
+      'Defensive smart contract architecture practices'
+    ],
+    prerequisites: ['Basic Solidity or typed programming knowledge'],
+    capacity: 90,
+    registeredCount: 56,
+    accentColor: '#A9C9B2',
+    coverImage: 'https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    id: 'hardware-hack',
+    number: '10',
+    title: 'HARDWARE TEARDOWN & REBUILD',
+    subtitle: 'PCB Design, Soldering & Reverse Engineering',
+    category: 'Workshop',
+    date: 'Mar 05, 2027',
+    time: '10:00 – 16:00 IST',
+    venue: 'Electronics Workshop Lab',
+    status: 'Filling Fast',
+    description: 'Take apart legacy electronics, trace PCB traces with logic analyzers, and solder your own bespoke microcontroller development board.',
+    fullOverview: 'Equipped with soldering irons, oscilloscopes, and hot-air reflow stations, participants craft a custom USB gadget to take home.',
+    keyTakeaways: [
+      'Schematic capture and board routing in KiCad',
+      'Surface-mount (SMD) soldering techniques',
+      'Hardware communication protocols (I2C, SPI, UART)'
+    ],
+    prerequisites: ['All safety gear provided; no prior soldering required'],
+    capacity: 40,
+    registeredCount: 38,
+    accentColor: '#F1C8A8',
+    coverImage: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    id: 'cyber-defense',
+    number: '11',
+    title: 'CAPTURE THE FLAG // RED VS BLUE',
+    subtitle: 'Live Penetration Testing & Defense',
+    category: 'Challenge',
+    date: 'Mar 12, 2027',
+    time: '12:00 – 22:00 IST',
+    venue: 'Virtual CTF Arena & Network Lab',
+    status: 'Open',
+    description: '10-hour tactical capture-the-flag tournament spanning web exploitation, reverse engineering, binary exploitation, and OSINT.',
+    fullOverview: 'Compete in a sandbox environment where attacking teams uncover hidden flags while defensive blue teams reinforce firewall rules.',
+    keyTakeaways: [
+      'Live vulnerability exploitation in controlled sandboxes',
+      'Incident containment and forensic log analysis',
+      'Prizes and recognition for top exploit writeups'
+    ],
+    prerequisites: ['Familiarity with Linux and web technologies'],
+    capacity: 120,
+    registeredCount: 81,
+    accentColor: '#172D29',
+    coverImage: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    id: 'showcase-expo',
+    number: '12',
+    title: 'ANNUAL TECHNOVATION EXPO',
+    subtitle: 'Public Innovation Showcase & Demo Day',
+    category: 'Exhibition',
+    date: 'Mar 26, 2027',
+    time: '10:00 – 19:00 IST',
+    venue: 'University Convention Center',
+    status: 'Open',
+    description: 'The culminating celebration of student innovation. 40+ deployed research projects, live robotic demonstrations, interactive kiosks, and industry keynote speakers.',
+    fullOverview: 'The premier university technology expo bringing together over 1,500 students, faculty, industry executives, and startup founders.',
+    keyTakeaways: [
+      'Interactive hands-on exhibitions of all club projects',
+      'Networking with hiring engineering directors',
+      'Awards for Best Innovation, Design Excellence, and Social Impact'
+    ],
+    prerequisites: ['Open to all students and university community'],
+    capacity: 800,
+    registeredCount: 512,
+    accentColor: '#315B4C',
+    coverImage: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80',
+  },
+];
